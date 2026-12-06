@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/2ee1ee26-a96b-4b6c-b97d-4cae6cab37e2
+type: papyrus:Article
+title: "Maximize Value, Not Intelligence"
+---
 
 
 _Use the cheapest model that can do the job. Then measure whether it actually did._

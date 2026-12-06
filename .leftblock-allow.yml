@@ -1,0 +1,174 @@
+# LeftBlock overrides: each entry approves one reviewed value (one rule
+# matching one exact value in one file). Changing the matched value re-blocks
+# it; unrelated edits to the line do not. `kind` is the rule's category,
+# shown for reviewers; it is not part of matching.
+version: 1
+allow:
+  - id: "2286acd25928b34e"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "28ebe1ccb5921273"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "885e2e670898a78c"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "8afe30e27273521a"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "1a9fe4292ad6fe78"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "c22ebfee6e3f36b9"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "ccda7211b111ea21"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "d59cb1b363dce335"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "f1d1242ebb594196"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "6b8ff1e21cf2e61c"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "24dd2e35f93c236e"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "c8bcc1ef25ae9242"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "b080e406d5ea8529"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "707f1a85fcd24dbf"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "52540b5efbfcb483"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "8dc14ce6bc210386"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "cdd2b04ab1620cd0"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "8f4bbf20bcba719e"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "2b690304015033a7"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "0cede2d76fdf35f4"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "4277578c20ce8849"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "0a938013fbc06ac4"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "712ca936d546b574"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "de29217dfb93555c"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "f446a1a3f999326a"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Papyrus pod permanent id (minted by papyrus pod id under https://anth.us/kb/), not a session id"
+    added: 2026-12-06
+  - id: "c3c6aa937f2d1644"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "be44c9ba1eb3da37"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06
+  - id: "6bb0cd35a19eb77f"
+    rule: "leftblock-session-uuid"
+    file: "stories/ANTH-<uuid>/article.md"
+    kind: "Bare UUID (potential session/agent identifier)"
+    reason: "Kanbus story folder id, not a session id"
+    added: 2026-12-06

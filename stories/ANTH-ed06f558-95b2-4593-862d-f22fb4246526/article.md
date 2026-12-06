@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/1b0203d4-b4c6-4450-a4a5-056a2390aa10
+type: papyrus:Article
+title: "Jev vs Laya: same labels, same questions, one variable"
+---
 # Jev vs Laya: Same Labels, Same Questions, One Variable
 
 *We ran Jev and the open-weights Laya through one harness where only the engine changes. Jev led by 4.7 points alone and 6.8 with our feedback layer, and then fine-tuning Laya on the same 140 labels beat both.*

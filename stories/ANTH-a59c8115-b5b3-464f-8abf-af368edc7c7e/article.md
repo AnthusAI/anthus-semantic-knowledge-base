@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/d96ba8ed-2ed1-424f-8494-09d2c76a1cfa
+type: papyrus:Article
+title: "Text rendered as images for VLMs: LensVLM link post"
+---
 # Text as an Image, Then a Magnifying Glass
 
 **Status:** Published to https://anth.us/blog/text-as-image-lensvlm/ on 2026-09-24.

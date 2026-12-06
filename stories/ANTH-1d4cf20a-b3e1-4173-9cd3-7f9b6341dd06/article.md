@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/c94ce49a-68fd-4230-bf8d-130357748928
+type: papyrus:Article
+title: "Desert Ant Labs: little brains, no token meter"
+---
 # The Compute Is Already Paid For
 
 **Status:** Published to anth.us.

@@ -1,9 +1,10 @@
 ---
+id: https://anth.us/kb/d0a5de9e-17b7-4db4-87dc-926eeab229c5
+type: papyrus:Article
 title: "Fine-Tuning Jev: You Can't. Here's What Gets You the Same Effect"
 slug: "fine-tuning-jev"
 date: "2026-09-23"
 excerpt: "You can't fine-tune Jev: TypeSafe serves the same weights to everyone. So we kept it frozen and adapted the questions and a small fitted head around it. On 140 labels, one new plain-English question bought 10 points of accuracy, and it finds the hidden pattern about a quarter of the time."
-state: draft
 ---
 
 Say you've got an AI model grading text for you: support tickets, call transcripts, product reviews. It's fast, it's cheap, and most of the time it agrees with your team. Then you notice it getting one kind of case wrong, the same way, over and over. Your reviewers are following a rule nobody ever wrote down, and the model has no way to know it.

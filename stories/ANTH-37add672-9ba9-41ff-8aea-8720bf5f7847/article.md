@@ -1,3 +1,9 @@
+---
+id: https://anth.us/kb/16f991b8-110c-485a-8114-001b9704464d
+type: papyrus:Article
+title: "From pair programmer to executive"
+see_also: ["[[stories/ANTH-0b6e8bb1-8286-4a4b-a479-5f849056e720/article]]"]
+---
 # From pair programmer to executive
 
 I didn’t even hear about the bug until after it was fixed.

@@ -1,3 +1,9 @@
+---
+id: https://anth.us/kb/efe19345-96ff-4b82-96bc-ca96280531f8
+type: papyrus:Article
+title: "Grok Bot Gave My Coding Agents a Boss"
+see_also: ["[[stories/ANTH-37add672-9ba9-41ff-8aea-8720bf5f7847/article]]"]
+---
 
 
 <div

@@ -1,0 +1,11 @@
+{
+  "@context": [
+    "papyrus.context.jsonld",
+    {
+      "@base": "https://anth.us/kb/",
+      "site": "https://anth.us/ns#",
+      "slug": "site:slug",
+      "excerpt": "site:excerpt"
+    }
+  ]
+}
