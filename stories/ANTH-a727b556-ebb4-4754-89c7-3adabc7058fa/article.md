@@ -1,3 +1,9 @@
+---
+id: https://anth.us/kb/61af81ce-b8fa-41ac-99d7-84304a12ae11
+type: papyrus:Article
+title: "Can You Fix It? Gating, Averaging and Fine-Tuning Against a Gendered Verdict"
+see_also: ["[[stories/ANTH-3cb9808e-1dd7-4834-881f-c6fb0fdbec1b/article]]", "[[stories/ANTH-a099a85f-c829-4fcd-aca8-6137ec8c4bac/article]]", "[[stories/ANTH-ed06f558-95b2-4593-862d-f22fb4246526/article]]"]
+---
 # Can You Fix It? Gating, Averaging and Fine-Tuning Against a Gendered Verdict
 
 *The verdict moves on "she". We put a gate on the learning loop that rejects any question whose answer moves with the pronoun. It kept out the obvious ones and still made a hiring shortlist worse, because a question can ignore the pronoun and read gender from the words. Here's what worked instead.*

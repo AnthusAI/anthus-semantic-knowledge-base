@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/ab4e9a5e-7688-4da1-a917-0448979c008c
+type: papyrus:Article
+title: "RubyHack report: RubyGems as an agent data channel"
+---
 # The Package Registry Became a Data Channel
 
 Date: September 12, 2026

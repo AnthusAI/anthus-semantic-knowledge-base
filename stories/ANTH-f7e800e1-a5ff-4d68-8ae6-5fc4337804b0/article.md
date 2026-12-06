@@ -1,3 +1,9 @@
+---
+id: https://anth.us/kb/57953aa9-7368-4d1f-970c-e36a75b5342f
+type: papyrus:Article
+title: "Plexus Is a Classifier Lab: Operationalizing Classifiers at Scale"
+see_also: ["[[stories/ANTH-123b30db-a03f-4a6d-ab0f-848f6a9940da/article]]", "[[stories/ANTH-a099a85f-c829-4fcd-aca8-6137ec8c4bac/article]]", "[[stories/ANTH-ed06f558-95b2-4593-862d-f22fb4246526/article]]"]
+---
 # Plexus Is a Classifier Lab: Operationalizing Classifiers at Scale
 
 Say you've got a hosted decision model grading text for you: support tickets, call transcripts, product reviews. It's fast and cheap, and most of the time it agrees with your reviewers. We put one in front of 8,801 labelled items and had reviewers agree or disagree with its verdicts one at a time, the way a QA team would. Its confidence got honest fast. Out of the box it was about 15 points overconfident; after 87 rounds of feedback the gap was 3. Its accuracy didn't move. Through those same 87 rounds it sat at 77 percent, because the rule the reviewers were following wasn't in any question we'd asked it.

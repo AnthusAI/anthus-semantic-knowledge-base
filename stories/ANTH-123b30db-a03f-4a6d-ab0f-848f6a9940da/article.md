@@ -1,3 +1,9 @@
+---
+id: https://anth.us/kb/f999e51a-83b2-4b8b-9248-fe05c085fbc2
+type: papyrus:Article
+title: "Distilling an aligned Jev system into a classifier you own"
+see_also: ["[[stories/ANTH-a099a85f-c829-4fcd-aca8-6137ec8c4bac/article]]", "[[stories/ANTH-ed06f558-95b2-4593-862d-f22fb4246526/article]]"]
+---
 # Distilling an Aligned Jev System into a Classifier You Own
 
 A hosted AI model is the easy way to start scoring text: no training data, no GPUs, an answer in a quarter of a second. It's also a meter that never stops running. Every ticket, transcript or review you score is another request, for as long as you keep scoring.

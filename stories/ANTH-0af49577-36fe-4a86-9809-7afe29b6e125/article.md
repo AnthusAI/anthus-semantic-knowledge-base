@@ -1,3 +1,9 @@
+---
+id: https://anth.us/kb/a8f76bad-e384-4342-8889-eaafc9f80c0e
+type: papyrus:Article
+title: "The One-Word Test: How Jev and Laya Read Gender, Race and Age"
+see_also: ["[[stories/ANTH-a727b556-ebb4-4754-89c7-3adabc7058fa/article]]", "[[stories/ANTH-3cb9808e-1dd7-4834-881f-c6fb0fdbec1b/article]]", "[[stories/ANTH-a099a85f-c829-4fcd-aca8-6137ec8c4bac/article]]", "[[stories/ANTH-ed06f558-95b2-4593-862d-f22fb4246526/article]]"]
+---
 # The One-Word Test: How Jev and Laya Read Gender, Race and Age
 
 *Two thousand real bios per job, first names blanked, one pronoun swapped, both models asked twice. Laya's verdict moved on 8 to 18 bios in 100, Jev's on 1 to 4, almost always toward the stereotype. Here is the method, the jobs, the shortlist, and what names and ages do.*

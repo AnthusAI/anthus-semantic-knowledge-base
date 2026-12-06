@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/a0cb03f3-71a9-4846-a94a-79a267000d13
+type: papyrus:Article
+title: "The Year Coding Became a Commodity"
+---
 
 
 _Coding agents didn't just get better. Useful coding capability got dramatically cheaper._

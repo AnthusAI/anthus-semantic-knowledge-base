@@ -1,3 +1,8 @@
+---
+id: https://anth.us/kb/8597fea7-387d-45e5-9930-78a8eae8171e
+type: papyrus:Article
+title: "We Told the AI She Was a Woman. It Demoted Her"
+---
 # We Told the AI She Was a Woman. It Demoted Her
 
 *A new kind of AI makes instant decisions about people: who gets an interview, whose claim gets flagged. It's cheap and fast, and companies are adopting it without checking what it does. We checked. It quietly ranks women lawyers below men, and every company using it makes the same mistake.*
